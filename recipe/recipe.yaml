@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.67.0-lock.0"
+  version: "2.67.0-lock.1"
 
 package:
   name: aqua
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/aquaproj/aqua/archive/v${{ version }}.tar.gz
-  sha256: fbf8a5735e91b54f6ee569547f58215f22c02b8e7d3bed7c4b79379446b6b9ae
+  sha256: 80158892f354e87467b1b68008e0e95b53f94b4a676e4f1b115cf4628743e56a
 
 build:
   number: 0
